@@ -1,0 +1,58 @@
+{
+  "siteName": "Sawubona Commons",
+  "siteUrl": "https://datahub.sawubona-commons.eu/",
+  "idPrefix": "https://datahub.sawubona-commons.eu/id/",
+  "nanopub": {
+    "vocabularyUrl": "https://sawubona-commons.eu/ns/nanopub#",
+    "agentUrl": "https://datahub.sawubona-commons.eu/nanopub-agent",
+    "agentName": "Sawubona Commons Bot",
+    "toolUrl": "https://datahub.sawubona-commons.eu/",
+    "toolName": "Sawubona Commons"
+  },
+  "menu": [],
+  "home": {
+    "heroImage": "branding/hero.jpg"
+  },
+  "partners": [
+    {
+      "name": "ECHOES-ECCCH",
+      "url": "https://www.echoes-eccch.eu",
+      "logo": "branding/partners/echoes-eccch.png"
+    },
+    {
+      "name": "Wereldmuseum",
+      "url": "https://welkom.wereldmuseum.nl",
+      "logo": "branding/partners/wereldmuseum.png"
+    },
+    {
+      "name": "Plimpton 322",
+      "url": "https://p-322.com",
+      "logo": "branding/partners/plimpton-322-mail-footer.png"
+    }
+  ],
+  "funding": {
+    "emblems": [
+      {
+        "image": "branding/funding/eu-emblem-official.png",
+        "alt": "European Union emblem",
+        "width": 250
+      },
+      {
+        "image": "branding/funding/ukri-emblem-official.png",
+        "alt": "UK Research and Innovation emblem",
+        "width": 150
+      }
+    ],
+    "paragraphs": [
+      "Sawubona Commons has received support through a cascading grant from ECHOES, which is funded by the European Union under Grant Agreement No. 101157364, with the support of UK Research and Innovation (UKRI) under the UK Government’s Horizon Europe funding guarantee No. 10110142 and No. 10110466.",
+      "Funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or ECHOES. Neither the European Union nor the granting authority can be held responsible for them."
+    ]
+  },
+  "font": {
+    "files": [
+      "theme/fonts/montserrat-latin-wght-normal.woff2",
+      "theme/fonts/montserrat-latin-ext-wght-normal.woff2"
+    ],
+    "weight": "100 900"
+  }
+}

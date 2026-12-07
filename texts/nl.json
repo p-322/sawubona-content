@@ -1,0 +1,16 @@
+{
+  "Meta": {
+    "title": "Sawubona Commons Datahub"
+  },
+  "Home": {
+    "title": "Sawubona Commons",
+    "description": "Sawubona Commons stelt erfgoedinstellingen en gemeenschappen in staat om collectiedata over objecten die tijdens eeuwen van koloniale overheersing zijn verworven en verhandeld te publiceren, te verbinden en te verrijken. Draag lokale kennis, perspectieven en onderzoek bij over de gebeurtenissen die tot de verwerving en overdracht van objecten hebben geleid, gekoppeld aan bestaande records en traceerbaar via transparante herkomst. <link>Bekijk hoe dit werkt.</link>"
+  },
+  "Navigation": {
+    "consortium": "Sawubona Commons",
+    "footerText": "Sawubona Commons is een neutrale samenwerkingsomgeving waarin Europese instellingen en gemeenschappen van herkomst hun collecties verbinden, kennis delen en een gedeeld begrip ontwikkelen vanuit vele perspectieven."
+  },
+  "LocalContextsNoticesOverview": {
+    "defaultProvider": "Sawubona Commons"
+  }
+}

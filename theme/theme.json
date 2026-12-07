@@ -1,0 +1,67 @@
+{
+  "colors": {
+    "ink": {
+      "50": "#f7f8fa",
+      "100": "#f2f2f5",
+      "200": "#e6e9ed",
+      "300": "#d9dde2",
+      "400": "#b6bcc5",
+      "500": "#8c929b",
+      "600": "#67707b",
+      "700": "#4e5561",
+      "800": "#3b4048",
+      "900": "#2b2f36",
+      "950": "#1e2126"
+    },
+    "accent": {
+      "50": "#f1f5f7",
+      "100": "#e3ebee",
+      "200": "#c9d8de",
+      "300": "#9db2ba",
+      "400": "#86a0aa",
+      "500": "#6e858e",
+      "600": "#57707a",
+      "700": "#465a63",
+      "800": "#36454c",
+      "900": "#263036"
+    },
+    "surface": {
+      "DEFAULT": "#ffffff",
+      "muted": "#f2f2f5",
+      "frost": "rgba(255, 255, 255, 0.94)"
+    },
+    "body": "#4e5561",
+    "heading": "#3b4048",
+    "link": "#57707a",
+    "line": "#d9dde2"
+  },
+  "fontFamily": {
+    "sans": [
+      "var(--font-sans)",
+      "\"Avenir Next\"",
+      "Avenir",
+      "Montserrat",
+      "\"Helvetica Neue\"",
+      "Helvetica",
+      "Arial",
+      "sans-serif"
+    ],
+    "mono": [
+      "SFMono-Regular",
+      "Consolas",
+      "\"Liberation Mono\"",
+      "Menlo",
+      "monospace"
+    ]
+  },
+  "boxShadow": {
+    "card": "0 30px 60px rgba(53, 58, 67, 0.12)",
+    "card-sm": "0 12px 28px rgba(53, 58, 67, 0.07)",
+    "quote": "0 18px 35px rgba(53, 58, 67, 0.08)"
+  },
+  "backgroundImage": {
+    "hero-shade": "linear-gradient(180deg, rgba(59, 64, 72, 0.16) 0%, rgba(59, 64, 72, 0.55) 100%)",
+    "heading-rule": "linear-gradient(90deg, #c9d8de, #9db2ba)"
+  }
+}
+
