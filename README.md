@@ -26,6 +26,20 @@ With the datahub checked out beside this repository:
 a missing file, a text the datahub does not have, a logo that
 `settings.json` names but that is not here.
 
+## Which datahub this is built against
+
+The file `datahub-version` names one version of p-322/datahub: a tag or a
+commit. Every build here uses exactly that version, so a change to the
+datahub reaches this site only when that file is changed.
+
+## What a push does
+
+`.github/workflows/build-image.yml` builds the site as a container image and
+starts it once to see that it answers. On a pull request that is all. On a
+push to `main` the image is then pushed to `ghcr.io/p-322/sawubona-content`,
+tagged `main` and with the commit. Putting a new image on the server is a
+separate step, in p-322/devops.
+
 ## What must not change
 
 `idPrefix` and everything under `nanopub` in `settings.json`. People,
