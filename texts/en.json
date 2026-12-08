@@ -4,7 +4,8 @@
   },
   "Home": {
     "title": "Sawubona Commons",
-    "description": "Sawubona Commons enables cultural heritage institutions and communities to publish, connect, and enrich collection data on objects that were acquired and traded over centuries of colonial rule. Contribute local knowledge, perspectives, and research on the events that led to the acquisition and transfer of objects, linked to existing records and traced through transparent provenance. <link>See how this works</link>"
+    "description": "Sawubona Commons enables cultural heritage institutions and communities to publish, connect, and enrich collection data on objects that were acquired and traded over centuries of colonial rule. Contribute local knowledge, perspectives, and research on the events that led to the acquisition and transfer of objects, linked to existing records and traced through transparent provenance.",
+    "subtitle": "A European data platform and collaboration environment for colonial collection data"
   },
   "Navigation": {
     "consortium": "Sawubona Commons",
