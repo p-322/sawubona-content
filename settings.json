@@ -10,6 +10,7 @@
     "toolName": "Sawubona Commons"
   },
   "menu": [],
+  "favicon": "branding/favicon.ico",
   "home": {
     "heroImage": "branding/hero.jpg"
   },
