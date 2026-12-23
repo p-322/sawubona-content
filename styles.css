@@ -1,0 +1,10 @@
+/*
+ * Sawubona's own stylesheet. The datahub loads it after its own.
+ */
+
+/* Sawubona is in English only: no language menu in the header. Cloudflare
+   sends every /nl address to its English page (p-322/devops,
+   terraform/servers/enterprise/sawubona-english.tf). */
+#top div:has(> .relative > button[aria-haspopup='menu']) {
+  display: none;
+}

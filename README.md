@@ -12,6 +12,7 @@ nothing of any one customer and is built against a folder like this one.
 | `theme/fonts/` | Montserrat, the cross-platform stand-in for Avenir Next. |
 | `texts/en.json`, `texts/nl.json` | The interface texts Sawubona words differently from the datahub. |
 | `pages/en/`, `pages/nl/` | The about, FAQ and contact pages. |
+| `styles.css` | Sawubona's own stylesheet: it hides the language menu, because the site is in English only. The Dutch texts and pages are here because the datahub asks for both languages; nobody sees them. |
 | `branding/` | The photograph on the home page, the partner logos, the funders' emblems. |
 
 ## Seeing a change
